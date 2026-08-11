@@ -29,7 +29,7 @@ pipeline {
                 branch 'hotfix'
             }
             steps {
-                echo 'This is Hotfix Branch'
+                echo 'This is Hotfix Branch.'
                 echo 'Deploying Hotfix Branch...'
             }
         }
