@@ -1,0 +1,38 @@
+pipeline {
+
+    agent any
+
+    stages {
+
+        stage('Master Branch') {
+            when {
+                branch 'master'
+            }
+            steps {
+                echo 'This is Master Branch'
+                echo 'Deploying Master Branch...'
+            }
+        }
+
+        stage('Development Branch') {
+            when {
+                branch 'development'
+            }
+            steps {
+                echo 'This is Development Branch.'
+                echo 'Deploying Development Branch...'
+            }
+        }
+
+        stage('Hotfix Branch') {
+            when {
+                branch 'hotfix'
+            }
+            steps {
+                echo 'This is Hotfix Branch'
+                echo 'Deploying Hotfix Branch...'
+            }
+        }
+    }
+
+ 
